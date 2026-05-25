@@ -1,0 +1,49 @@
+# Dependencies
+my_react_app/node_modules/
+my_react_app2/node_modules/
+node_modules/
+
+# Build outputs
+my_react_app/dist/
+my_react_app2/dist/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+my_react_app/.env
+my_react_app/.env.local
+my_react_app/.env.*.local
+my_react_app2/.env
+my_react_app2/.env.local
+my_react_app2/.env.*.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Development
+.eslintcache
+*.tsbuildinfo
